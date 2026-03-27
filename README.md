@@ -1,16 +1,12 @@
-## Hi there 👋
+### reninvicta
+[![X](https://img.shields.io/badge/@RenInvicta-black?logo=X)](https://x.com/RenInvicta)
+[![Roblox](https://img.shields.io/badge/@reninvicta-black?logo=Roblox)](https://roblox.com/users/698511703/profile)\
+I'm Ren, a full-stack developer who has been programming since 2018.\
+You can contact me through Discord! My username is reninvicta.\
+Currently working on:
+- [NOVA Emulator](https://github.com/reninvicta/NOVA) A fully custom-built Java emulator, emulating a custom instruction set.
+- [ImperialTech](https://github.com/reninvicta/ImperialTech-Core) A ROBLOX framework designed with modularness in mind. Built-in logging tool and network abstraction layer.
 
-<!--
-**reninvicta/reninvicta** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Previously worked on:
+- [Intro Pages](https://github.com/reninvicta/intro-pages) Designed as an alternative to mainstream personal intruction pages. Supports anonymous messaging.
+- [DirCrypt](https://github.com/reninvicta/DirCrypt) A vault-style directory + file encryption multitool which supports post-quantum cryptography via Kyber1024.
