@@ -1,5 +1,5 @@
 ### reninvicta
-[![X](https://img.shields.io/badge/@RenInvicta-black?logo=X)](https://x.com/RenInvicta)
+[![X](https://img.shields.io/badge/@reninvicta-black?logo=X)](https://x.com/reninvicta)
 [![Roblox](https://img.shields.io/badge/@reninvicta-black?logo=Roblox)](https://roblox.com/users/698511703/profile)\
 I'm Ren, a full-stack developer who has been programming since 2018.\
 You can contact me through Discord! My username is reninvicta.\
